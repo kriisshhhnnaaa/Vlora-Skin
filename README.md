@@ -1,27 +1,36 @@
-![VLORA Skin banner](docs/portfolio/banner.svg)
+![VLORA Skin — editorial cover](docs/portfolio/cover.svg)
 
 # VLORA Skin
 
-Fictional skincare storefront — project by Chaital Srivastava (Krishna).
+**An editorial skincare storefront.**
 
-## Recovery status
-Partial archived source recovered; not yet tested.
+## Project overview
+VLORA Skin is a fictional skincare storefront built as an HTML and CSS design exercise. The visual direction combines dark plum backgrounds, soft mauve accents and elegant typography.
 
-## Technology
-HTML and CSS
+## Recovered files
+| File | Purpose |
+|---|---|
+| index.html | Storefront landing page |
+| about.html | Brand information |
+| shop.html | Product browsing |
+| categories.html | Category navigation |
+| bestsellers.html | Featured products |
+| checkout.html | Demonstration checkout |
+| contact.html | Contact page |
+| style.css | Shared styling |
 
-## Scope and next steps
-Eight archived HTML/CSS files recovered. Missing images, other pages and assets may cause broken links. Forms are demonstrations, not real commerce.
+## Design and implementation
+The project uses static HTML pages and a shared stylesheet rather than a JavaScript framework. The intended experience emphasizes clear navigation, product presentation and consistent styling across pages.
 
-## Verification
-No new production build or end-to-end test has been completed during recovery.
+## Run locally
+Clone or download the repository and open index.html in a modern browser. A local static server can also serve the files. No dependency installation is required for the recovered HTML/CSS files.
 
+## Recovery limitations
+The eight files are recovered archived source. Some referenced images, assets and pages may be missing. Forms and checkout are demonstrations; no real payment, order processing or backend is claimed.
 
-## Visual identity
-Dark plum, soft mauve and elegant serif headings.
+## Restoration checklist
+Audit relative links, restore missing images, check stylesheet references, validate markup and test responsive layouts. No new browser verification has been performed.
 
-![Concept workflow](docs/portfolio/workflow.svg)
+---
 
-![Color palette](docs/portfolio/palette.svg)
-
-[Art direction](docs/portfolio/ART-DIRECTION.md). Illustrations are concept artwork, not screenshots. No new functional tests performed.
+Project by Chaital Srivastava. Cover is editorial concept artwork, not an application screenshot.
